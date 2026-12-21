@@ -93,6 +93,26 @@ footer line. A page made at one level should look like a page made at another by
   A tool's: version, data and its date, units, and its About link last. A record's: designation, revision or version,
   date, units, data source, and its status last. The full title block (ISO 7200) is for drawings and boards
   ([`hardware.md`](hardware.md)) and an app's about box.
+- **Notice strip** (`.fs-notice`) **and notice line** (`.fs-foot-notice`). A site may say one short thing that changes
+  through the year (an awareness month, a science or space day, a safety reminder): one strip under the header and one line
+  in the footer, never more.
+  - The strip runs across the page under the header and scrolls away with it: one line of `small` type in ink on the
+    surface, a 1 px rule under it, its text starting where the column's does. Where the line doesn't fit, it wraps; it is
+    never cut short, faded or hidden behind an ellipsis.
+  - Its words are its one link, to the organizer's own page or the site's help page. A close button ends it (an ×, named
+    "Hide this notice", 32 px square): closing hides that notice in this browser until it next comes round; nothing
+    else is kept and nothing is sent.
+  - It is a labeled region (`<aside aria-label="Notice">`) and it is still: no motion, no icon or emoji, and no color
+    that carries meaning.
+  - The notice line takes a row of its own at the footer's end, in the footer's muted type, with its one link.
+  - The reader's browser picks both by date from a dated table whose every row names its organizer's page and the day
+    it was read. A script right after the header writes the strip before the page first paints, so nothing moves;
+    with scripts off, neither shows. Nothing looks up where the reader is: a line for one country names it.
+  - One notice at a time: the narrowest window wins (a day over a week over a month). A solemn day stands alone, with
+    nothing in the footer. No exclamation marks, and no "happy" on a solemn day. A notice about mental health links a
+    help page, never a phone number.
+  - The page's check opens the strip on a date in each month and fails it clipped, overlapping the header or the text,
+    or unlabeled, at every width in every theme.
 
 ## Site patterns
 
