@@ -6,7 +6,7 @@
 
 ### Hi, I'm Neer.
 
-I'm a software engineer in Auburn, Alabama. Under the name [FusionSpace](https://fusionspace.co) I make free, open-source
+I'm a software engineer. Under the name [FusionSpace](https://fusionspace.co) I make free, open-source
 software for hobby and high-power rockets: [HPR Sim](https://hpr.fusionspace.co/the-simulator.html), a flight simulator,
 and the suite I'm building around it.
 
@@ -15,20 +15,25 @@ and the suite I'm building around it.
 It's one suite for hobby and high-power rockets, written in Rust and licensed MIT or Apache-2.0. Every product's source
 and releases live in [fusionspace-eridanus](https://github.com/nrdptel/fusionspace-eridanus).
 
-HPR Sim is released: version [0.1.0](https://github.com/nrdptel/fusionspace-eridanus/releases/tag/v0.1.0), from 2026-10-08. It's a 6-DOF
-flight simulator: a Rust library, the `hpr` command and a Python package. It reads OpenRocket designs, flies Monte Carlo
-dispersions, and publishes [how far to trust it](https://hpr.fusionspace.co/trusting-a-simulation.html).
-[Guide](https://hpr.fusionspace.co/the-simulator.html) · [Docs](https://hpr.fusionspace.co/) ·
+HPR Sim and the analyzer are released: version [0.2.0](https://github.com/nrdptel/fusionspace-eridanus/releases/tag/v0.2.0), from
+2026-12-21. HPR Sim is a 6-DOF flight simulator: a Rust library, the `hpr` command and a Python package. It reads
+OpenRocket designs, flies Monte Carlo dispersions, and publishes
+[how far to trust it](https://hpr.fusionspace.co/trusting-a-simulation.html). The analyzer reads a flight computer's log
+and sets the flight beside its simulation. Its error bounds have been checked on synthetic flights only.
+[Simulator guide](https://hpr.fusionspace.co/the-simulator.html) ·
+[Analyzer guide](https://hpr.fusionspace.co/the-analyzer.html) · [Docs](https://hpr.fusionspace.co/) ·
 [PyPI](https://pypi.org/project/fusionspace-hpr/) · [crates.io](https://crates.io/crates/fusionspace-hpr)
 
-To try it, run `pip install fusionspace-hpr` for Python, or `cargo install fusionspace-hpr-cli --locked` for the `hpr`
+To try them, run `pip install fusionspace-hpr` for Python, or `cargo install fusionspace-hpr-cli --locked` for the `hpr`
 command. The rest of the suite is in preparation:
 
-- the Analyzer, for 0.2, will read a flight computer's log and set the flight beside its simulation;
-- the Competition Kit, for 0.4, will hold challenge rules, presets and submission packs for student rocketry competitions;
-- the app, with a preview in 0.5 and then 1.0, will do design, simulation and flight replay on the desktop, the web and
-  phones;
-- after 1.0 come the Motor Designer, the Recovery Designer and Avionics.
+- 0.3 will bring accuracy work from Mach 0 to 2.5, diagnosis of a flight's common faults, and the Competition Kit's
+  challenge rules, presets and submission packs for student rocketry competitions;
+- 1.0 will bring the app, for design, simulation and flight replay, on the desktop first, with a beta download about two
+  months earlier;
+- 1.1, the competition season, will bring airbrakes, the design assistant, parachutes and motor hardware in the catalog,
+  and the field kit;
+- after 1.1 come the Motor Designer, the Recovery Designer and Avionics.
 
 #### Web tools
 

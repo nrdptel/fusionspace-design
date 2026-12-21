@@ -14,7 +14,7 @@ BADGES = [("FusionSpace", "Rev C", "0B0F1C", "3350D6"), ("status", "active", "33
 def q(x): return x.replace("-", "--").replace("_", "__").replace(" ", "%20")
 def badge(l, m, c, lc): return f"![{l}: {m}](https://img.shields.io/badge/{q(l)}-{q(m)}-{c}?style=flat-square&labelColor={lc})"
 
-# The README on github.com/nrdptel, word for word (October 19, 2026), with what fusionspace.co lists, in the maintainer's own
+# The README on github.com/nrdptel, word for word (December 21, 2026), with what fusionspace.co lists, in the maintainer's own
 # voice (product/writing.md#voice): no item opens with a bold label. The banners are the @2x ones: GitHub's sanitizer drops
 # srcset's 1x/2x descriptors, so the large file is the only source. Lists, not tables: a table scrolls sideways on a phone.
 PROFILE = """<picture>
@@ -25,7 +25,7 @@ PROFILE = """<picture>
 
 ### Hi, I'm Neer.
 
-I'm a software engineer in Auburn, Alabama. Under the name [FusionSpace]({site_url}) I make free, open-source
+I'm a software engineer. Under the name [FusionSpace]({site_url}) I make free, open-source
 software for hobby and high-power rockets: [HPR Sim](https://hpr.fusionspace.co/the-simulator.html), a flight simulator,
 and the suite I'm building around it.
 
@@ -34,20 +34,25 @@ and the suite I'm building around it.
 It's one suite for hobby and high-power rockets, written in Rust and licensed MIT or Apache-2.0. Every product's source
 and releases live in [fusionspace-eridanus]({github}/fusionspace-eridanus).
 
-HPR Sim is released: version [0.1.0]({github}/fusionspace-eridanus/releases/tag/v0.1.0), from 2026-10-08. It's a 6-DOF
-flight simulator: a Rust library, the `hpr` command and a Python package. It reads OpenRocket designs, flies Monte Carlo
-dispersions, and publishes [how far to trust it](https://hpr.fusionspace.co/trusting-a-simulation.html).
-[Guide](https://hpr.fusionspace.co/the-simulator.html) · [Docs](https://hpr.fusionspace.co/) ·
+HPR Sim and the analyzer are released: version [0.2.0]({github}/fusionspace-eridanus/releases/tag/v0.2.0), from
+2026-12-21. HPR Sim is a 6-DOF flight simulator: a Rust library, the `hpr` command and a Python package. It reads
+OpenRocket designs, flies Monte Carlo dispersions, and publishes
+[how far to trust it](https://hpr.fusionspace.co/trusting-a-simulation.html). The analyzer reads a flight computer's log
+and sets the flight beside its simulation. Its error bounds have been checked on synthetic flights only.
+[Simulator guide](https://hpr.fusionspace.co/the-simulator.html) ·
+[Analyzer guide](https://hpr.fusionspace.co/the-analyzer.html) · [Docs](https://hpr.fusionspace.co/) ·
 [PyPI](https://pypi.org/project/fusionspace-hpr/) · [crates.io](https://crates.io/crates/fusionspace-hpr)
 
-To try it, run `pip install fusionspace-hpr` for Python, or `cargo install fusionspace-hpr-cli --locked` for the `hpr`
+To try them, run `pip install fusionspace-hpr` for Python, or `cargo install fusionspace-hpr-cli --locked` for the `hpr`
 command. The rest of the suite is in preparation:
 
-- the Analyzer, for 0.2, will read a flight computer's log and set the flight beside its simulation;
-- the Competition Kit, for 0.4, will hold challenge rules, presets and submission packs for student rocketry competitions;
-- the app, with a preview in 0.5 and then 1.0, will do design, simulation and flight replay on the desktop, the web and
-  phones;
-- after 1.0 come the Motor Designer, the Recovery Designer and Avionics.
+- 0.3 will bring accuracy work from Mach 0 to 2.5, diagnosis of a flight's common faults, and the Competition Kit's
+  challenge rules, presets and submission packs for student rocketry competitions;
+- 1.0 will bring the app, for design, simulation and flight replay, on the desktop first, with a beta download about two
+  months earlier;
+- 1.1, the competition season, will bring airbrakes, the design assistant, parachutes and motor hardware in the catalog,
+  and the field kit;
+- after 1.1 come the Motor Designer, the Recovery Designer and Avionics.
 
 #### Web tools
 
