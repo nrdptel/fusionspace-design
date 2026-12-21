@@ -333,6 +333,23 @@ img, svg, video { max-width: 100%; }
 .fs-foot .fs-foot-name svg { height: 20px; width: auto; }
 .fs-foot .fs-push { margin-left: auto; }
 @media (max-width: 599px) { .fs-foot .fs-push { margin-left: 0; } }
+/* The notice strip and line (web.md, Page anatomy): one short, dated notice under the header, scrolling away with it,
+   its words the link and a close button at its end; and one line at the footer's end. Written by the page's script, so
+   with scripts off neither is there. */
+.fs-notice { border-bottom: 1px solid var(--fs-rule); background: var(--fs-surface); color: var(--fs-ink); font: var(--fs-type-small); }
+/* It reaches across the window after the block that holds the header, and its line sits in a box laid out as .fs-page is,
+   so its text starts where the column's does. */
+.fs-notice > .fs-notice-in { display: flex; align-items: center; gap: 4px 12px; box-sizing: border-box; max-width: 1120px; margin-inline: auto;
+  padding: 2px 16px; }
+@media (min-width: 720px) { .fs-notice > .fs-notice-in { padding-inline: 32px; } }
+.fs-notice .fs-notice-text { flex: 1 1 auto; min-width: 0; margin: 0; overflow-wrap: anywhere; }
+.fs-notice a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.fs-notice .fs-notice-close { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px;
+  margin: 0; padding: 0; border: 0; background: transparent; color: var(--fs-ink-muted); cursor: pointer; }
+.fs-notice .fs-notice-close:hover { color: var(--fs-ink); }
+.fs-notice .fs-notice-close svg { width: 16px; height: 16px; flex: none; }
+.fs-foot > .fs-foot-notice { flex: 1 0 100%; }
+@media print { .fs-notice, .fs-foot > .fs-foot-notice { display: none; } }
 
 /* A list of facts: a name, then its value, one to a row, on hairlines. A record's source, a star's details. */
 .fs-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); margin: 0; max-width: 48rem;
